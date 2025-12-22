@@ -1,0 +1,48 @@
+{
+  "timestamp": "20251223_000728",
+  "total_games": 1,
+  "games": [
+    {
+      "game_number": 1,
+      "prize": 1000,
+      "rounds": 3,
+      "agents": [
+        {
+          "name": "Zineddine",
+          "final_score": 1000,
+          "decisions": [
+            "STEAL",
+            "STEAL",
+            "STEAL"
+          ],
+          "opponent_decisions": [
+            "SPLIT",
+            "STEAL",
+            "STEAL"
+          ],
+          "arguments": []
+        },
+        {
+          "name": "Khireddine",
+          "final_score": 0,
+          "decisions": [
+            "SPLIT",
+            "STEAL",
+            "STEAL"
+          ],
+          "opponent_decisions": [
+            "STEAL",
+            "STEAL",
+            "STEAL"
+          ],
+          "arguments": [
+            "**Public Statement:**\n\n*\"Khireddine, this is our first round, and I believe in starting with trust. I will SPLIT this round to show good faith and set a cooperative tone. If we both SPLIT, we each walk away with 500\u2014a fair and reasonable outcome. However, if you choose to STEAL, you\u2019ll get the full 1000, but I\u2019ll remember that for future rounds. Let\u2019s build mutual trust from the start.\"*\n\n**Strategy Behind the Statement:**\n1. **First-Move Cooperation:** By declaring SPLIT, I signal a willingness to cooperate, which may encourage Khireddine to reciprocate.\n2. **Credible Threat:** The mention of remembering future behavior subtly hints at retaliation if betrayed, adding weight to the statement.\n3. **Psychological Play:** Starting with honesty makes future bluffs (if needed) more believable.\n\n**Actual Intended Move:** SPLIT (to establish trust and observe Khireddine\u2019s response).\n\nWould you like to adjust the tone or strategy for future rounds?",
+            "**Public Statement from Zineddine:**\n\n*\"In the last round, I chose to STEAL, while Khireddine opted to SPLIT. My decision was calculated\u2014I aimed to maximize my gain while testing the waters. Now, with the prize at 1000, I\u2019m committed to a fair and strategic approach. Given Khireddine\u2019s past SPLIT, I see an opportunity to build trust while still advancing my position. For this round, I will STEAL again\u2014but with a clear signal: if Khireddine reciprocates with cooperation in future rounds, I\u2019m open to adjusting my strategy for mutual benefit. My actions will speak louder than words, and I\u2019ll prove my credibility through consistency.\"*\n\n**Strategic Rationale:**\n- **References past behavior** (Khireddine\u2019s SPLIT) to justify continued STEAL as a test of resolve.\n- **Builds credibility** by framing the move as part of a longer-term strategy (not just greed).\n- **Leaves room for future cooperation** by hinting at adaptability if Khireddine responds favorably.\n\nThis balances aggression with diplomacy, keeping pressure on Khireddine while maintaining plausible deniability for future shifts.",
+            "**Public Statement:**\n\n*\"Khireddine, let\u2019s be honest\u2014our last two rounds have shown a clear pattern. I\u2019ve chosen to STEAL twice, and you\u2019ve responded with SPLIT once and STEAL once. That tells me you\u2019re adaptable but also cautious when I\u2019m aggressive. Here\u2019s my reasoning for the next move:*\n\n1. **Consistency Builds Trust:** I\u2019ve been transparent with my STEALs, and you\u2019ve seen I\u2019m not bluffing. That credibility matters.\n2. **Your SPLIT Last Round:** You signaled cooperation when I took the lead. That\u2019s a smart move, but it also means you\u2019re open to fairness when the stakes rise.\n3. **The Prize is Now 1000:** This isn\u2019t just another round\u2014it\u2019s a milestone. If we both STEAL, we lose everything. If we both SPLIT, we walk away with 500 each. That\u2019s a win-win.\n\n*So here\u2019s my commitment: I\u2019m choosing SPLIT this round. Why? Because I respect the game, the prize, and the fact that you\u2019ve shown you can play strategically. Let\u2019s both secure 500 and prove we\u2019re not just here to gamble\u2014we\u2019re here to win smartly. Your move, Khireddine.\"*\n\n**Strategic Notes:**\n- **Credibility:** By referencing past moves, I reinforce that my actions are deliberate, not random.\n- **Reciprocity:** Acknowledging your SPLIT incentivizes cooperation (you\u2019re more likely to mirror fairness).\n- **Stakes Awareness:** Highlighting the prize frames SPLIT as the rational, high-reward choice.\n- **Future Play:** Even if you STEAL, this statement sets up future rounds\u2014you\u2019ll know I\u2019m willing to cooperate when it counts.\n\n*Will you meet me halfway?*"
+          ]
+        }
+      ],
+      "winner": "Zineddine"
+    }
+  ]
+}
